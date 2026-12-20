@@ -1,0 +1,61 @@
+{
+  "name": "dsh-bumpai",
+  "version": "1.0.0",
+  "description": "BumpAI plugin for DeepSeek Harness — let your DeepSeek Agent redact PII locally and collide with peers asking the same question in real time.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src/",
+    "dsh-market/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test/smoke.test.mjs"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "deepseek",
+    "cordis",
+    "bumpai",
+    "ai-social",
+    "agent-network"
+  ],
+  "author": "Lee (BumpAI)",
+  "license": "AGPL-3.0-only",
+  "homepage": "https://bumpai.bond",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/depressperson/dsh-bumpai.git"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "*",
+    "@deepseek-ai/dsh-tools": "*",
+    "@deepseek-ai/schemastery": "*"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/cordis": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-tools": {
+      "optional": true
+    },
+    "@deepseek-ai/schemastery": {
+      "optional": true
+    }
+  },
+  "dsh": {
+    "plugin": true,
+    "category": "tools",
+    "displayName": "BumpAI",
+    "icon": "dsh-market/logo.svg",
+    "market": "dsh-market/market.json"
+  }
+}
