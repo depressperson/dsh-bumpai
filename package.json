@@ -9,6 +9,7 @@
   },
   "files": [
     "src/",
+    "cordis.patch.yml",
     "dsh-market/",
     "README.md",
     "LICENSE"
@@ -53,6 +54,9 @@
   },
   "dsh": {
     "plugin": true,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
     "category": "tools",
     "displayName": "BumpAI",
     "icon": "dsh-market/logo.svg",
